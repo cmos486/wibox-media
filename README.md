@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/brand/out/firmware/icon-256.png" width="128" height="128" alt="WiBox Media icon"></p>
+
 # 🏠 WiBox Media
 
 **Custom firmware for the Fermax WiBox intercom module — so your door entry
@@ -313,3 +315,11 @@ make device-status     # status and recent logs
 > — install a real release if you want the change to stick.
 
 Details in [Development](docs/development.md) and [About this fork](FORK.md).
+
+## 🧩 WiBox family
+
+Three projects, one origin, same icon family:
+
+- **wibox-media** (this project): firmware for the Fermax WiBox module: SIP, RTSP video with audio backchannel, MQTT entities for Home Assistant.
+- [wibox-intercom-video-card](https://github.com/cmos486/wibox-intercom-video-card): Home Assistant dashboard card: live WebRTC video, two-way audio and the door button.
+- [wibox-intercom-call](https://github.com/cmos486/wibox-intercom-call): Home Assistant integration and Android app: the door rings on your phone like a call.

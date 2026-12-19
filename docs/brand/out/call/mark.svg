@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- WiBox family icon template. 512 x 512, three layers: background, module, glyph.
+     Palette and rules: README.md. The glyph layer is filled in by build.py from glyphs/<project>.svg;
+     the dashed circle shows the badge area a glyph must stay inside (radius 64 around 352,352, shown at 1.12x). -->
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <g id="background"/>
+  <g id="module" stroke="#10292E" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="136" y="108" width="196" height="312" rx="40" fill="#CBD9DB"/>
+    <rect x="120" y="92" width="196" height="312" rx="40" fill="#F7F5F0"/>
+    <g fill="none" stroke-width="16">
+      <path d="M186.9 180.9 A44 44 0 0 1 249.1 180.9"/>
+      <path d="M201.4 195.4 A23.5 23.5 0 0 1 234.6 195.4"/>
+    </g>
+    <circle cx="218" cy="212" r="9" fill="#10292E" stroke="none"/>
+    <circle cx="218" cy="246" r="11" fill="#FFB238" stroke-width="7"/>
+    <rect x="188" y="282" width="60" height="22" rx="11" fill="#10292E" stroke="none"/>
+    <g stroke-width="10">
+      <path d="M164 352 V372"/>
+      <path d="M188 352 V372"/>
+      <path d="M212 352 V372"/>
+    </g>
+  </g>
+  <g id="glyph">
+    <circle cx="352" cy="352" r="114" fill="#FFB238" stroke="#10292E" stroke-width="14"/>
+    <g transform="translate(352 352) scale(1.12) translate(-352 -352)"><g stroke="#10292E" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="294" y="302" width="50" height="98" rx="5" fill="#F7F5F0" stroke-width="12"/>
+  <circle cx="333" cy="353" r="6" fill="#10292E" stroke="none"/>
+  <path transform="translate(350 318) scale(2.65)" stroke="none" fill="#10292E" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+</g></g>
+  </g>
+</svg>

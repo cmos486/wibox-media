@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- WiBox family icon, simplified variant for 64 px and below. Same layers and palette as template.svg:
+     the module is a plain silhouette (no Wi-Fi, LED, button or vents), the badge is larger (radius 150, about 55 %
+     of the icon) and the glyph comes from glyphs/<project>-small.svg, drawn with thick strokes inside a radius-96
+     area around (316, 316) (dashed guide). -->
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <g id="background">
+    <rect x="0" y="0" width="512" height="512" rx="112" fill="#23707A"/>
+  </g>
+  <g id="module" stroke="#10292E" stroke-width="20" stroke-linejoin="round">
+    <rect x="106" y="90" width="172" height="312" rx="40" fill="#CBD9DB"/>
+    <rect x="86" y="70" width="172" height="312" rx="40" fill="#F7F5F0"/>
+  </g>
+  <g id="glyph">
+    <circle cx="316" cy="316" r="150" fill="#FFB238" stroke="#10292E" stroke-width="20"/>
+    <circle cx="316" cy="316" r="96" fill="none" stroke="#10292E" stroke-width="2" stroke-dasharray="6 6" opacity="0.35" data-guide="1"/>
+    <!--GLYPH-->
+  </g>
+</svg>

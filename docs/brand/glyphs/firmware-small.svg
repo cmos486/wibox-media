@@ -1,0 +1,6 @@
+<!-- wibox-media, small sizes: a chip with two pins a side and bold brackets. -->
+<g stroke="#10292E" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <rect x="254" y="254" width="124" height="124" rx="18" fill="#F7F5F0" stroke-width="22"/>
+  <path d="M292 226 V246 M340 226 V246 M292 386 V406 M340 386 V406 M226 292 H246 M226 340 H246 M386 292 H406 M386 340 H406" stroke-width="20"/>
+  <path d="M302 290 L280 316 L302 342 M330 290 L352 316 L330 342" stroke-width="18"/>
+</g>

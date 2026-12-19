@@ -1,0 +1,5 @@
+<!-- wibox-intercom-video-card, small sizes: a screen with a big play triangle. -->
+<g stroke="#10292E" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="226" y="254" width="180" height="124" rx="16" fill="#F7F5F0" stroke-width="22"/>
+  <path d="M296 284 V348 L350 316 Z" fill="#10292E" stroke-width="8"/>
+</g>

@@ -1,0 +1,6 @@
+<!-- wibox-intercom-video-card: a screen playing video. -->
+<g stroke="#10292E" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="294" y="306" width="116" height="78" rx="10" fill="#F7F5F0" stroke-width="12"/>
+  <path d="M342 327 V363 L372 345 Z" fill="#10292E" stroke-width="4"/>
+  <path d="M352 386 V398 M328 402 H376" fill="none" stroke-width="12"/>
+</g>
