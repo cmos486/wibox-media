@@ -121,6 +121,21 @@ automation:
 Opening the notification lands on the dashboard with the card; from there you
 see the visitor, talk, and open the door — at home or away.
 
+## 5. Answer from your phone
+
+The notification above opens a dashboard. If you want the bell to **ring like a
+phone call** instead (full-screen ring over the lock screen, slide to answer,
+video, push-to-talk, open door and spoken messages at the door, at home and away
+without a VPN), install **[WiBox Intercom Call](https://github.com/cmos486/wibox-intercom-call)**: a Home Assistant
+integration plus an Android app. Get the APK from its
+[latest release](https://github.com/cmos486/wibox-intercom-call/releases/latest).
+
+It uses the same pieces as this guide: the WiBox camera through go2rtc with the
+audio backchannel enabled (section 1), WebRTC on 8555 for calls away from home
+(section 2), and [AlexxIT WebRTC Camera](https://github.com/AlexxIT/WebRTC)
+v3.7 or newer. It replaces the notification automation in section 4; keep the
+card for tablets and dashboards.
+
 ## Notes / troubleshooting
 
 - **Mic works on PC / 5G but not on home WiFi**: the app is probably using an

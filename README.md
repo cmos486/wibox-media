@@ -35,6 +35,29 @@ subscription, and it keeps working if a company changes its mind.
 
 ---
 
+## 📱 Answer the door from your phone
+
+When someone rings the street door, **[WiBox Intercom Call](https://github.com/cmos486/wibox-intercom-call)** turns your
+Android phone into a real call screen: it wakes the screen, shows over the lock
+screen and rings like a phone call. Slide to answer and you get:
+
+- 📹 live video from the door
+- 🗣️ push-to-talk, so the visitor hears you
+- 🚪 an "Open door" button
+- 🔊 ready-made messages spoken through the intercom's loudspeaker ("Coming down", "Leave it in the mailbox"...)
+- 🌍 the same at home and away, **without a VPN**
+
+It is a Home Assistant integration plus an Android app.
+👉 **[Download the APK from the latest release](https://github.com/cmos486/wibox-intercom-call/releases/latest)** and follow the
+[install steps](https://github.com/cmos486/wibox-intercom-call#install).
+
+**Requirements:** a WiBox running the [wibox-media](https://github.com/cmos486/wibox-media)
+firmware with the RTSP **audio backchannel** enabled (otherwise the visitor will
+not hear you), the Home Assistant Companion app on the phone, and
+[AlexxIT WebRTC Camera](https://github.com/AlexxIT/WebRTC) **v3.7 or newer**.
+
+---
+
 ## ✨ What you get
 
 | | |

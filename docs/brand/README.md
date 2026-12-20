@@ -64,6 +64,18 @@ python3 build.py              # all glyphs -> out/, and preview.png (512, 128 an
                               # plus the simplified variant at 128 px)
 ```
 
+### GitHub social preview
+
+`social.py` draws the 1280 x 640 image GitHub shows when the repo is linked: the icon, the name and one line. Run
+`build.py` first.
+
+```
+python3 social.py firmware "WiBox Media" "Custom firmware for the Fermax WiBox intercom: see, talk and open the door, no vendor cloud"
+```
+
+It writes `social-preview.png`. GitHub has no API for it: upload it by hand in the repo's Settings > General >
+Social preview > Edit > Upload an image.
+
 ## A new project
 
 1. Draw its glyph in `glyphs/<name>.svg`: one `<g>` with plain shapes in the palette above, inside a circle of radius
